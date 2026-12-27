@@ -1,0 +1,197 @@
+{
+ "schema": "mwr.downloads.v1",
+ "items": [
+  {
+   "kind": "pack",
+   "id": "asphalt.cc0_photo.global",
+   "version": "1.0.0",
+   "title": "Asfalto fotográfico CC0 (ambientCG y Poly Haven) por tipo de vía y bioma",
+   "revision": "69c7a736c895d6cecb5584c69ab4e3c7c2d81dd1229b2503e890b7030d9688e6",
+   "bytes": 40245104,
+   "parts": [
+    {
+     "release": "texturas-1",
+     "name": "asphalt.cc0_photo.global_1.0.0_69c7a736.1.zip",
+     "bytes": 40245569,
+     "sha256": "5ed240a6a3c39f2a3a5946109617a358bfa3a467163924af31f79fa9c114b1ed"
+    }
+   ]
+  },
+  {
+   "kind": "pack",
+   "id": "banners.own.makeworldrace",
+   "version": "1.1.0",
+   "title": "Vallas de la marca Make World Race (marca propia, tratada como patrocinador)",
+   "revision": "e0561f53dfdf1df3d3d77f2d107c318726191afb8c112825f5f0acfc81cc3927",
+   "bytes": 761243,
+   "parts": [
+    {
+     "release": "texturas-1",
+     "name": "banners.own.makeworldrace_1.1.0_e0561f53.1.zip",
+     "bytes": 761667,
+     "sha256": "6f5a4d702b10a82c62dae45e69c54a08e56ddf4d3f95a810b8f0fddd4a7fe4c2"
+    }
+   ]
+  },
+  {
+   "kind": "pack",
+   "id": "banners.private.liqui_moly",
+   "version": "1.0.0",
+   "title": "Vallas de patrocinio (permiso escrito de Liqui Moly, uso privado)",
+   "revision": "8d6d0c4ec17acc64755fa3f3ec0e249df2348592b02e83e02686cfef7de4ef5c",
+   "bytes": 1295208,
+   "parts": [
+    {
+     "release": "texturas-1",
+     "name": "banners.private.liqui_moly_1.0.0_8d6d0c4e.1.zip",
+     "bytes": 1295498,
+     "sha256": "5bbb7528ec04ee53050838c0c5638aa828d5a0313bed2c1b24625af8fd1fb44e"
+    }
+   ]
+  },
+  {
+   "kind": "pack",
+   "id": "foliage.cc0_leaves.ambientcg",
+   "version": "1.0.0",
+   "title": "Hojas CC0 de ambientCG para las copas de los árboles",
+   "revision": "7c2dba9c7c9e26bb0eb75bc1d110f2b96614c85a0e0db99abc610023cb69f72d",
+   "bytes": 638590,
+   "parts": [
+    {
+     "release": "texturas-1",
+     "name": "foliage.cc0_leaves.ambientcg_1.0.0_7c2dba9c.1.zip",
+     "bytes": 642701,
+     "sha256": "bff69666477fee427e3fd24d4b3c2ab42b221aceaf0cb33e0cdab36c0e2782f9"
+    }
+   ]
+  },
+  {
+   "kind": "pack",
+   "id": "ground.cc0_photo.polyhaven",
+   "version": "1.1.0",
+   "title": "Fotos CC0 de Poly Haven para el detalle cercano del suelo (sotobosque, hierba, tierra, grava)",
+   "revision": "585a49ead714583ebfab96a1b3569b062ef77b7bafec536505cbb123728382e4",
+   "bytes": 64896772,
+   "parts": [
+    {
+     "release": "texturas-1",
+     "name": "ground.cc0_photo.polyhaven_1.1.0_585a49ea.1.zip",
+     "bytes": 64888529,
+     "sha256": "f8ea10887612da305dc10285076927c1db6b24a3a726f7457e224408cf7b4f33"
+    }
+   ]
+  },
+  {
+   "kind": "pack",
+   "id": "tree.cc0_models.polyhaven",
+   "version": "1.5.0",
+   "title": "Real CC0 tree models baked for the game (Poly Haven)",
+   "revision": "9d129b869f2b5f84c12313b03db7413abff10a5151459b7d7927267aebf64c24",
+   "bytes": 483600633,
+   "parts": [
+    {
+     "release": "texturas-1",
+     "name": "tree.cc0_models.polyhaven_1.5.0_9d129b86.1.zip",
+     "bytes": 482742622,
+     "sha256": "fa0abf51b226250a8883ac87f6d706c4c0ba6d318311f5be9b7ec140c69e0767"
+    }
+   ]
+  },
+  {
+   "kind": "pack",
+   "id": "decals.own.generated",
+   "version": "1.0.0",
+   "title": "Calcos y texturas generadas adicionales",
+   "revision": "a01395c155496f09189d579802d068b6575fda95a951a0754b26e6a4c26c709d",
+   "bytes": 1250315759,
+   "parts": [
+    {
+     "release": "texturas-1",
+     "name": "decals.own.generated_1.0.0_a01395c1.1.zip",
+     "bytes": 1250240694,
+     "sha256": "7657f110348a89d90daa1f2014f65f9f0d6d88972484678575b4c11c62577de5"
+    }
+   ]
+  },
+  {
+   "kind": "pack",
+   "id": "tex.cc0_photo.global",
+   "version": "1.0.0",
+   "title": "Texturas fotográficas CC0 (Poly Haven / ambientCG), todas las familias",
+   "revision": "7e35665c5c555dc628c2da120090f65c20254c7267e19993ec7c003b0f8a4624",
+   "bytes": 221757377,
+   "parts": [
+    {
+     "release": "texturas-1",
+     "name": "tex.cc0_photo.global_1.0.0_7e35665c.1.zip",
+     "bytes": 221757339,
+     "sha256": "d8188d5fd469670d0f4c0b97bd7812fa42948435416e3070ccbf17d129758b45"
+    }
+   ]
+  },
+  {
+   "kind": "pack",
+   "id": "tex.cc0_photo.polyhaven",
+   "version": "1.2.0",
+   "title": "Texturas fotográficas CC0 de Poly Haven para fachadas y tejados (todas las familias)",
+   "revision": "507fe7e827c26dbcedf53f8ec60f21ca7915ef1dce01948290e4d9e5f0e133b6",
+   "bytes": 294737286,
+   "parts": [
+    {
+     "release": "texturas-1",
+     "name": "tex.cc0_photo.polyhaven_1.2.0_507fe7e8.1.zip",
+     "bytes": 294737062,
+     "sha256": "a33a6f85615c5f78913f6680bfb0d942a5ae6c7b5cf48801853347a5c0714169"
+    }
+   ]
+  },
+  {
+   "kind": "pack",
+   "id": "tex.own.facades_generated",
+   "version": "1.0.0",
+   "title": "Texturas propias generadas para familias sin foto CC0 (entramado de madera, tejas asfálticas)",
+   "revision": "fd346f38332fe4aefa079509a1cebcb9e392bbd76361e0293033ab0cedf8ffaa",
+   "bytes": 3314137,
+   "parts": [
+    {
+     "release": "texturas-1",
+     "name": "tex.own.facades_generated_1.0.0_fd346f38.1.zip",
+     "bytes": 3314124,
+     "sha256": "a237601fe54b99b604ea7bfd139c6d62c0801f32847735ee266693820dd59ac2"
+    }
+   ]
+  },
+  {
+   "kind": "pack",
+   "id": "people.mwr.makehuman",
+   "version": "1.4.0",
+   "title": "Personas 3D (MakeHuman CC0)",
+   "revision": "a948228a8a09fef7fe5ede60d47207c48bffe1e506259836003e602578893618",
+   "bytes": 40309692,
+   "parts": [
+    {
+     "release": "texturas-1",
+     "name": "people.mwr.makehuman_1.4.0_a948228a.1.zip",
+     "bytes": 40263822,
+     "sha256": "be33ee43c47942f96e9688d02b2582cad091cfb08ef04324ecbab99c4ad1dfa7"
+    }
+   ]
+  },
+  {
+   "kind": "style",
+   "id": "cyberpunk",
+   "version": "1.5.0",
+   "title": "Cyberpunk glitch",
+   "revision": "eeb9acc6bf9569a3410aa2f70d7871d51e24562725ef6d699dc59a05c946d12b",
+   "bytes": 229481576,
+   "parts": [
+    {
+     "release": "texturas-1",
+     "name": "cyberpunk_1.5.0_eeb9acc6.1.zip",
+     "bytes": 229493691,
+     "sha256": "dd9f1286b8605c29393fa0b2de9f7b5e495f8ccce20fa5d009031360b7ea4086"
+    }
+   ]
+  }
+ ]
+}
