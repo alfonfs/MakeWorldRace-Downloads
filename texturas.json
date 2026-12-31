@@ -102,14 +102,14 @@
    "id": "decals.own.generated",
    "version": "1.0.0",
    "title": "Calcos y texturas generadas adicionales",
-   "revision": "a01395c155496f09189d579802d068b6575fda95a951a0754b26e6a4c26c709d",
-   "bytes": 1250315759,
+   "revision": "445d74d2a16ec4d2a4891ceac57b375d180d33ed06e1865d46a162b2418984a7",
+   "bytes": 1280362483,
    "parts": [
     {
-     "release": "texturas-1",
-     "name": "decals.own.generated_1.0.0_a01395c1.1.zip",
-     "bytes": 1250240694,
-     "sha256": "7657f110348a89d90daa1f2014f65f9f0d6d88972484678575b4c11c62577de5"
+     "release": "texturas-2",
+     "name": "decals.own.generated_1.0.0_445d74d2.1.zip",
+     "bytes": 1280284566,
+     "sha256": "fa72d32c86f810e332797b0402766405a45eb1d3dec16994d8c30137e3dd69a4"
     }
    ]
   },
